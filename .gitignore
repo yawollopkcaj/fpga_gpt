@@ -1,0 +1,23 @@
+# Quartus compilation databases and temp files (HUGE junk)
+/db/
+/incremental_db/
+/simulation/
+/greybox_tmp/
+/hc_output/
+/.qsys_edit/
+*.qws
+*.bak
+*.done
+*.smsg
+*.summary
+*.jdi
+*.pin
+*.pof
+*.sld
+*.sopcinfo
+*.txt
+
+# Keep the RBF so people can flash it immediately, but ignore other outputs
+output_files/*
+!output_files/*.rbf
+!output_files/*.sof
